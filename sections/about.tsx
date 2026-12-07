@@ -69,66 +69,66 @@ export default function About() {
       </div>
 
       <div className="relative mx-auto flex max-w-8xl flex-col items-center gap-8 px-4 py-8 sm:px-8 xl:flex-row xl:items-start">
-        <div className="relative mx-auto grid w-full max-w-2xl grid-cols-1 gap-2 sm:grid-cols-2 xl:grid-cols-3">
+        <div className="relative order-2 mx-auto grid w-full max-w-2xl grid-cols-3 gap-2 xl:order-1">
           <Image
             src={About1}
             width={600}
             height={600}
             alt="about-image"
-            className="aspect-3/2 h-full w-full rounded-xl object-cover xl:col-start-1 xl:row-start-1"
+            className="aspect-3/2 h-full w-full rounded-xl object-cover col-start-1 row-start-1"
           />
           <Image
             src={About2}
             width={600}
             height={600}
             alt="about-image"
-            className="aspect-3/2 h-full w-full rounded-xl object-cover xl:col-start-2 xl:row-start-1"
+            className="aspect-3/2 h-full w-full rounded-xl object-cover col-start-2 row-start-1"
           />
           <Image
             src={About3}
             width={600}
             height={600}
             alt="about-image"
-            className="aspect-3/2 h-full w-full rounded-xl object-cover xl:col-start-3 xl:row-start-1"
+            className="aspect-3/2 h-full w-full rounded-xl object-cover col-start-3 row-start-1"
           />
           <Image
             src={About4}
             width={600}
             height={600}
             alt="about-image"
-            className="aspect-3/2 h-full w-full rounded-xl object-cover xl:col-start-1 xl:row-start-2"
+            className="aspect-3/2 h-full w-full rounded-xl object-cover col-start-1 row-start-2"
           />
           <Image
             src={About5}
             width={600}
             height={600}
             alt="about-image"
-            className="aspect-3/2 h-full w-full rounded-xl object-cover xl:col-start-2 xl:row-start-2"
+            className="aspect-3/2 h-full w-full rounded-xl object-cover col-start-2 row-start-2"
           />
           <Image
             src={About6}
             width={600}
             height={600}
             alt="about-image"
-            className="aspect-3/2 h-full w-full rounded-xl object-cover xl:col-start-3 xl:row-start-2"
+            className="aspect-3/2 h-full w-full rounded-xl object-cover col-start-3 row-start-2"
           />
           <Image
             src={About7}
             width={600}
             height={600}
             alt="about-image"
-            className="aspect-3/2 h-full w-full rounded-xl object-cover xl:col-start-1 xl:row-start-3"
+            className="aspect-3/2 h-full w-full rounded-xl object-cover col-start-1 row-start-3"
           />
           <Image
             src={About8}
             width={600}
             height={600}
             alt="about-image"
-            className="aspect-3/2 h-full w-full rounded-xl object-cover xl:col-start-2 xl:row-start-3"
+            className="aspect-3/2 h-full w-full rounded-xl object-cover col-start-2 row-start-3"
           />
-          <div className="flex aspect-3/2 flex-col items-center justify-center rounded-xl bg-green-700/90 p-3 text-center text-white xl:col-start-3 xl:row-start-3">
-            <h2 className="text-4xl font-bold sm:text-5xl">5+</h2>
-            <p className="text-sm opacity-90">Years Of Experience</p>
+          <div className="col-start-3 row-start-3 flex aspect-3/2 flex-col items-center justify-center rounded-xl bg-green-700/90 p-1 text-center text-white sm:p-3">
+            <h2 className="text-2xl font-bold sm:text-5xl">5+</h2>
+            <p className="text-[10px] opacity-90 sm:text-sm">Years Of Experience</p>
           </div>
         </div>
         <div
@@ -137,7 +137,7 @@ export default function About() {
             backgroundSize: "200px",
             backgroundPosition: "top 20rem left 15rem",
           }}
-          className="hidden-right w-full max-w-xl bg-no-repeat py-4 text-white xl:py-10"
+          className="hidden-right order-1 w-full max-w-xl bg-no-repeat py-4 text-white xl:order-2 xl:py-10"
         >
           <div className="text-xl text-green-700">About Us</div>
           <h1 className="text-3xl text-white sm:text-4xl">
