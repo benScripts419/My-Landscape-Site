@@ -5,19 +5,23 @@ import Leaf from "@/assets/leaf-logo.png";
 export default function Footer() {
   return (
     <footer className="bg-black/85">
-      <div className="flex flex-col md:flex-row md:items-start md:justify-between max-w-7xl mx-auto gap-10 py-10 px-10 ">
+      <div className="mx-auto flex max-w-7xl flex-col gap-8 px-4 py-10 sm:px-8 md:flex-row md:items-start md:justify-between lg:gap-10">
         <div className="w-full md:w-1/3 max-w-md space-y-2">
-          <Image
-            src={Leaf}
-            width={60}
-            height={60}
-            alt="leaf-logo"
-            style={{ width: "auto", height: "auto" }}
-          />
+          <div className="flex flex-col items-start gap-1">
+            <Image
+              src={Leaf}
+              width={60}
+              height={60}
+              alt="leaf-logo"
+              style={{ width: "auto", height: "auto" }}
+            />
+            <span className="font-serif text-sm font-semibold tracking-wide text-white">
+              UrbanScape Studio
+            </span>
+          </div>
           <p className="text-md text-green-700 flex items-center">
-            [Company Name] has an ongoing training program that includes a
-            regular schedule of seminars and information updates greate explorer
-            pf the truth, the master builder.
+            We offer an ongoing training program that includes a regular
+            schedule of seminars and information updates.
           </p>
         </div>
 

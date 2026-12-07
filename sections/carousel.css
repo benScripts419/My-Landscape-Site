@@ -19,7 +19,7 @@
   position: absolute;
   top: 50%;
   left: 50%;
-  width: 280px;
+  width: min(280px, calc(100vw - 4rem));
   transform: translate(-50%, -50%) scale(0.5);
   opacity: 0;
   z-index: 1;
@@ -115,10 +115,10 @@
 }
 
 .arrow-left {
-  left: 100;
+  left: 1rem;
 }
 .arrow-right {
-  right: 100;
+  right: 1rem;
 }
 
 /* Dot indicators */
@@ -155,4 +155,15 @@
 
 .dot span:hover {
   opacity: 1;
+}
+
+@media (max-width: 640px) {
+  .carousel-container {
+    height: 460px;
+  }
+
+  .carousel-item.prev,
+  .carousel-item.next {
+    opacity: 0;
+  }
 }

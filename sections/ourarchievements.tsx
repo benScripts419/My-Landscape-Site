@@ -54,7 +54,7 @@ function Counter({ target, duration = 2000, suffix = "" }: CounterProps) {
 
   return (
     <div ref={counterRef}>
-      <h1 className="text-6xl text-white font-bold">
+      <h1 className="text-4xl font-bold text-white sm:text-5xl lg:text-6xl">
         {count}
         {suffix}
       </h1>
@@ -68,24 +68,24 @@ export default function OurAchievements() {
       className="bg-cover bg-center bg-no-repeat"
       style={{ backgroundImage: "url('/arch-bg.jpg')" }}
     >
-      <div className="flex flex-row items-center gap-8 overflow-hidden md:justify-between max-w-7xl mx-auto px-6 md:px-30 py-10 hidden-fade">
+      <div className="hidden-fade mx-auto grid max-w-7xl grid-cols-2 items-center gap-x-4 gap-y-8 px-4 py-10 sm:px-8 md:grid-cols-4 md:justify-between md:gap-8 lg:px-16">
         <div className="text-center shrink-0 min-w-25">
-          <Counter target={2860} suffix="+" />
+          <Counter target={15} suffix="+" />
           <p className="text-md text-white opacity-80">Projects Completed</p>
         </div>
 
         <div className="text-center shrink-0 min-w-25">
-          <Counter target={128} />
+          <Counter target={5} />
           <p className="text-md text-white opacity-80">Expert Landscapers</p>
         </div>
 
         <div className="text-center shrink-0 min-w-25">
-          <Counter target={14} />
+          <Counter target={1} />
           <p className="text-md text-white opacity-80">Landscaping Awards</p>
         </div>
 
         <div className="text-center shrink-0 min-w-25">
-          <Counter target={24} suffix="+" />
+          <Counter target={5} suffix="+" />
           <p className="text-md text-white opacity-80">Years of Experience</p>
         </div>
       </div>

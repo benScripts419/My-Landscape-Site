@@ -30,15 +30,17 @@ export default function Testimonials() {
     },
   ];
   return (
-    <section className="bg-black py-10 px-30 overflow-hidden">
+    <section className="overflow-hidden bg-black px-4 py-10 sm:px-8 lg:px-16">
       <div>
         <div className="border-b border-green-950">
           {" "}
-          <div className="flex flex-row items-center jusify-between gap-25 max-w-4xl mx-auto mb-10">
-            <div className="text-8xl font-bold">372+</div>
+          <div className="mx-auto mb-10 flex max-w-4xl flex-col items-center gap-5 text-center sm:flex-row sm:justify-between sm:gap-8 sm:text-left">
+            <div className="text-6xl font-bold sm:text-7xl lg:text-8xl">
+              50+
+            </div>
             <div className="flex flex-col justify-center space-y-4 hidden-up">
               <div className="text-xl text-green-700">Testimonials</div>
-              <h1 className="text-4xl text-white">
+              <h1 className="text-3xl text-white sm:text-4xl">
                 Global Clients Happy to Get{" "}
                 <span className="text-green-700">Our Gardening Services</span>
               </h1>

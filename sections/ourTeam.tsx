@@ -60,10 +60,10 @@ export default function OurTeam() {
   };
 
   return (
-    <section className="bg-black/95 px-30 py-20">
+    <section className="bg-black/95 px-4 py-14 sm:px-8 sm:py-16 lg:px-16 lg:py-20">
       <div className="text-center text-white space-y-4 max-w-xl mx-auto hidden-up">
         <div className="text-green-600 text-lg">Meet Our Team</div>
-        <h1 className="text-4xl font-semibold">
+        <h1 className="text-3xl font-semibold sm:text-4xl">
           Our Creative <span className="text-green-500">Team</span>
         </h1>
         <p className="opacity-70">

@@ -1,7 +1,7 @@
 export default function Shop() {
   return (
     <div className="h-screen bg-white flex items-center justify-center">
-      <h1>Our Shop</h1>
+      <h1>Page under maintenance</h1>
     </div>
   );
 }

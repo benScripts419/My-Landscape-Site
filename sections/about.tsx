@@ -7,7 +7,7 @@ import About4 from "@/assets/about-4.jpg";
 import About5 from "@/assets/about-5.jpg";
 import About6 from "@/assets/about-6.jpg";
 import About7 from "@/assets/about-7.jpg";
-import About8 from "@/assets/about-8.png";
+import About8 from "@/assets/about-8.jpg";
 
 export default function About() {
   return (
@@ -18,7 +18,7 @@ export default function About() {
       }}
       className="bg-[#011010] bg-no-repeat relative px-4 sm:px-16 xl:px-24"
     >
-      <div className="flex flex-col md:flex-row items-start justify-between gap-10 px-4 sm:px-10 py-5 max-w-8xl mx-auto">
+      <div className="mx-auto flex max-w-8xl flex-col items-start justify-between gap-8 px-4 py-8 sm:px-8 lg:flex-row lg:gap-6 lg:px-10">
         <div className="w-full max-w-sm text-white">
           <div className="font-bold text-xl">01</div>
           <h2 className="font-semibold">Guarantee Service</h2>
@@ -68,71 +68,68 @@ export default function About() {
         </div>
       </div>
 
-      <div className="flex justify-between gap-8 py-8 relative">
-        <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-2 relative max-w-2xl mx-auto">
+      <div className="relative mx-auto flex max-w-8xl flex-col items-center gap-8 px-4 py-8 sm:px-8 xl:flex-row xl:items-start">
+        <div className="relative mx-auto grid w-full max-w-2xl grid-cols-1 gap-2 sm:grid-cols-2 xl:grid-cols-3">
           <Image
             src={About1}
             width={600}
             height={600}
             alt="about-image"
-            className="object-cover aspect-3/2 rounded-xl"
+            className="aspect-3/2 h-full w-full rounded-xl object-cover xl:col-start-1 xl:row-start-1"
           />
           <Image
             src={About2}
             width={600}
             height={600}
             alt="about-image"
-            className="object-cover aspect-3/2 rounded-xl"
+            className="aspect-3/2 h-full w-full rounded-xl object-cover xl:col-start-2 xl:row-start-1"
           />
           <Image
             src={About3}
             width={600}
             height={600}
             alt="about-image"
-            className="object-cover aspect-3/2 rounded-xl"
+            className="aspect-3/2 h-full w-full rounded-xl object-cover xl:col-start-3 xl:row-start-1"
           />
           <Image
             src={About4}
             width={600}
             height={600}
             alt="about-image"
-            className="object-cover aspect-3/2 rounded-xl xl:row-start-1 xl:col-start-3 xl:col-span-1"
+            className="aspect-3/2 h-full w-full rounded-xl object-cover xl:col-start-1 xl:row-start-2"
           />
           <Image
             src={About5}
             width={600}
             height={600}
             alt="about-image"
-            className="object-cover aspect-3/2 rounded-xl xl:row-start-1 xl:col-span-2"
+            className="aspect-3/2 h-full w-full rounded-xl object-cover xl:col-start-2 xl:row-start-2"
           />
           <Image
             src={About6}
             width={600}
             height={600}
             alt="about-image"
-            className="object-cover aspect-3/2 rounded-xl xl:row-start-2 xl:col-start-3"
+            className="aspect-3/2 h-full w-full rounded-xl object-cover xl:col-start-3 xl:row-start-2"
           />
           <Image
             src={About7}
             width={600}
             height={600}
             alt="about-image"
-            className="object-cover aspect-3/2 rounded-xl"
+            className="aspect-3/2 h-full w-full rounded-xl object-cover xl:col-start-1 xl:row-start-3"
           />
           <Image
             src={About8}
             width={600}
             height={600}
             alt="about-image"
-            className="object-cover aspect-3/2 rounded-xl"
+            className="aspect-3/2 h-full w-full rounded-xl object-cover xl:col-start-2 xl:row-start-3"
           />
-        </div>
-        <div className="absolute top-56 left-120 hidden lg:flex items-center justify-center px-2 rounded-xl">
-          <h1 className="section-title">25+</h1>
-          <p className="section-description opacity-80">
-            Years Of
-            <br /> Experience
-          </p>
+          <div className="flex aspect-3/2 flex-col items-center justify-center rounded-xl bg-green-700/90 p-3 text-center text-white xl:col-start-3 xl:row-start-3">
+            <h2 className="text-4xl font-bold sm:text-5xl">5+</h2>
+            <p className="text-sm opacity-90">Years Of Experience</p>
+          </div>
         </div>
         <div
           style={{
@@ -140,29 +137,21 @@ export default function About() {
             backgroundSize: "200px",
             backgroundPosition: "top 20rem left 15rem",
           }}
-          className="text-white py-10 bg-no-repeat hidden-right"
+          className="hidden-right w-full max-w-xl bg-no-repeat py-4 text-white xl:py-10"
         >
           <div className="text-xl text-green-700">About Us</div>
-          <h1 className="text-4xl text-white">
-            Neighborhood Trees, Shrub
-            <br /> & Lawn{" "}
-            <strong className="text-4xl text-green-600">
-              Care Professional
-            </strong>
+          <h1 className="text-3xl text-white sm:text-4xl">
+            Neighborhood Trees, Shrub &amp; Lawn{" "}
+            <strong className="text-green-600">Care Professional</strong>
           </h1>
           <p className="mt-6 opacity-80">
-            Our employees are the backbone of our company. [company name] has an
-            <br />
+            Our employees are the backbone of UrbanScape Studio. We have an
             ongoing employee training program that includes a regular schedule
-            of
-            <br />
-            seminars and information updates on turf ofety procedurs.
+            of seminars and information updates on turf safety procedures.
           </p>
           <p className="mt-6 opacity-80 mb-4">
-            great explorer of the truth, the master-builder of human happiness.
-            No
-            <br />
-            one rejects, dislikes, or avoids pleasure itself, because it is
+            Great explorer of the truth, the master-builder of human happiness.
+            No one rejects, dislikes, or avoids pleasure itself, because it is
             pleasure.
           </p>
           <Button size="large" shape="rounded-full">
