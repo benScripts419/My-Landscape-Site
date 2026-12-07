@@ -18,52 +18,45 @@ export default function About() {
       }}
       className="bg-[#011010] bg-no-repeat relative px-4 sm:px-16 xl:px-24"
     >
-      <div className="mx-auto flex max-w-8xl flex-col items-start justify-between gap-8 px-4 py-8 sm:px-8 lg:flex-row lg:gap-6 lg:px-10">
-        <div className="w-full max-w-sm text-white">
+      <div className="mx-auto grid max-w-8xl grid-cols-2 gap-3 px-4 py-8 sm:gap-8 sm:px-8 lg:gap-8 lg:px-10">
+        <div className="w-full text-white lg:px-6">
           <div className="font-bold text-xl">01</div>
           <h2 className="font-semibold">Guarantee Service</h2>
           <p className="text-sm opacity-80">
             We stand behind every landscape we design and build. From concept to
-            completion, our process is structured, transparent, and
-            quality-controlled.
+            completion, our structured, transparent, quality-controlled process
+            keeps you informed and ensures every detail meets our standards.
           </p>
         </div>
 
-        <div className="hidden md:block w-2 h-40 bg-white/6"></div>
-
-        <div className="w-full max-w-sm text-white">
+        <div className="w-full text-white lg:px-6">
           <div className="font-bold text-xl">02</div>
           <h2 className="font-semibold">Quality Material</h2>
           <p className="text-sm opacity-80">
-            Our landscapes are crafted using carefully selected, high-quality
-            materials, natural stone, durable hardscape elements, and healthy
-            plant species suited to the environment. This ensures beauty,
-            sustainability, and performance over time.
+            We select high-quality materials, including natural stone, durable
+            hardscape elements, and healthy plants suited to the environment,
+            creating landscapes that deliver lasting beauty, sustainability, and
+            performance over time.
           </p>
         </div>
 
-        <div className="hidden md:block w-2 h-40 bg-white/6"></div>
-
-        <div className="w-full max-w-sm text-white">
+        <div className="w-full text-white lg:px-6">
           <div className="font-bold text-xl">03</div>
           <h2 className="font-semibold">No Hidden Cost</h2>
           <p className="text-sm opacity-80">
-            We believe great design starts with trust. Our pricing is clear and
-            upfront, with detailed project scopes and transparent budgets so you
-            know exactly what to expect, with no surprises along the way.
+            We believe great design starts with trust. Our clear, upfront
+            pricing, detailed project scopes, and transparent budgets help you
+            know what to expect, with no surprises along the way.
           </p>
         </div>
 
-        <div className="hidden md:block w-2 h-40 bg-white/6"></div>
-
-        <div className="w-full max-w-sm text-white">
+        <div className="w-full text-white lg:px-6">
           <div className="font-bold text-xl">04</div>
           <h2 className="font-semibold">Dedicated Team</h2>
           <p className="text-sm opacity-80">
-            Our team of landscape architects, designers, and contractors work
-            collaboratively to bring your vision to life. With technical
-            expertise and creative precision, we remain fully engaged throughout
-            every phase of the project.
+            Our landscape architects, designers, and contractors work together
+            to bring your vision to life. With technical expertise and creative
+            precision, we remain engaged through every phase of your project.
           </p>
         </div>
       </div>
